@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary-fixed": "#00460e",
+                    "error-dim": "#b92902",
+                    "tertiary-dim": "#025d16",
+                    "on-primary-fixed-variant": "#634e00",
+                    "secondary-fixed-dim": "#9bc7ff",
+                    "secondary": "#0b5ea0",
+                    "error": "#b02500",
+                    "surface-tint": "#705900",
+                    "on-primary-container": "#584500",
+                    "inverse-primary": "#fecb00",
+                    "on-background": "#362f00",
+                    "tertiary-fixed": "#9df197",
+                    "inverse-on-surface": "#a99e5f",
+                    "tertiary-container": "#9df197",
+                    "primary-fixed-dim": "#eebe00",
+                    "surface-container-lowest": "#ffffff",
+                    "primary": "#705900",
+                    "on-secondary-container": "#004980",
+                    "surface-bright": "#fff7d7",
+                    "on-tertiary": "#d1ffc8",
+                    "surface-variant": "#eede84",
+                    "on-error-container": "#520c00",
+                    "on-primary-fixed": "#413200",
+                    "surface-container": "#f8e998",
+                    "inverse-surface": "#110e00",
+                    "on-tertiary-fixed-variant": "#12661e",
+                    "on-secondary-fixed": "#003660",
+                    "secondary-container": "#b5d4ff",
+                    "outline-variant": "#baae6e",
+                    "error-container": "#f95630",
+                    "on-surface": "#362f00",
+                    "surface-container-highest": "#eede84",
+                    "background": "#fff7d7",
+                    "primary-fixed": "#fecb00",
+                    "on-error": "#ffefec",
+                    "surface-dim": "#e6d577",
+                    "on-secondary-fixed-variant": "#005390",
+                    "tertiary-fixed-dim": "#90e28a",
+                    "outline": "#82773d",
+                    "surface-container-low": "#fff2af",
+                    "tertiary": "#176a21",
+                    "primary-dim": "#624d00",
+                    "surface-container-high": "#f3e48e",
+                    "secondary-dim": "#00528e",
+                    "on-secondary": "#edf3ff",
+                    "on-primary": "#fff1d5",
+                    "on-surface-variant": "#655c25",
+                    "secondary-fixed": "#b5d4ff",
+                    "on-tertiary-container": "#005c15",
+                    "surface": "#fff7d7",
+                    "primary-container": "#fecb00"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "body": ["Manrope"],
+                    "label": ["Manrope"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 247, 215, 0.6);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="w-full pt-4 pb-2 bg-[#fff7d7] dark:bg-yellow-950 no-border tonal-shift-bg flat-no-shadows sticky top-0 z-40">
+<div class="flex justify-between items-center px-6 w-full max-w-7xl mx-auto">
+<button class="text-[#705900] dark:text-yellow-500 hover:bg-[#f8e998]/50 dark:hover:bg-yellow-900/30 transition-colors p-2 rounded-full scale-95 duration-200 flex items-center justify-center">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<h1 class="font-['Plus_Jakarta_Sans'] font-bold tracking-tight text-2xl italic text-[#705900] dark:text-yellow-500">Explorer</h1>
+<div class="w-10 h-10 rounded-full overflow-hidden border-2 border-primary-container">
+<img alt="User Profile" class="w-full h-full object-cover" data-alt="Close up portrait of a smiling woman with sun-kissed skin and natural lighting in a garden setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAGLVopC50VC65Y8Au5x5-zTygs_7jWwMVGZvgFGlCHMAm3Plet-XZyUquyHVhx7uG-p6FJi3eXD94MKUKiInyjyn0j-aDoq_15bqqlSEUHKMqBYHFGEfzqXoeu7v1hAKPCBJ3NES0FIzehaFeWn4XNlmcChs999dUNQaeXKYIKRV5JRJHurdmeShWF6EFU_6BEkilwa-SggfpD-xUIXm2L98vnctopLnThh-qCilvSi29YRg29Vmv7nZuVEiz2UTHk_Bh_UHufcAue"/>
+</div>
+</div>
+</header>
+<main class="max-w-7xl mx-auto px-6 py-8 space-y-10">
+<!-- Hero & Search -->
+<section class="space-y-6">
+<div>
+<h2 class="font-headline text-display-lg text-4xl md:text-5xl font-extrabold tracking-tight text-on-surface">
+                    Hello, <span class="text-primary">Julianne</span>
+</h2>
+<p class="text-on-surface-variant font-medium mt-2">Ready for your next Mediterranean escape?</p>
+</div>
+<div class="relative group max-w-2xl">
+<div class="absolute inset-y-0 left-5 flex items-center pointer-events-none text-primary">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="w-full h-16 pl-14 pr-6 rounded-full bg-surface-variant border-none focus:ring-2 focus:ring-primary text-on-surface placeholder:text-on-surface-variant font-semibold text-lg shadow-sm" placeholder="Where to next?" type="text"/>
+</div>
+</section>
+<!-- Recommended for You (Horizontal Scroll) -->
+<section class="space-y-4">
+<div class="flex justify-between items-end">
+<h3 class="font-headline text-2xl font-bold text-on-background">Recommended for You</h3>
+<button class="text-primary font-bold text-sm uppercase tracking-wider hover:underline">View All</button>
+</div>
+<div class="flex gap-6 overflow-x-auto no-scrollbar pb-4 snap-x">
+<!-- Card 1 -->
+<div class="min-w-[280px] md:min-w-[340px] snap-start relative group">
+<div class="aspect-[4/5] rounded-xl overflow-hidden shadow-sm">
+<img alt="Santorini" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Panoramic view of Santorini white buildings with blue domes overlooking the deep blue Aegean sea at sunset" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7wupcuTQF57vh4vPKRPXK9ODFanBr0-XmADcwhn1POptxFOEgTfNVlQEr_7kDTXoPDKXjkfT5fFWSR1PxDjBwzlRrK_HNHi8IRquW47gkCHQL_ehCXGaQwp3FJZWVno3cF0g6cXV0dRvlJXYl-ILj5a8xWXuvisHzYBbmNKvWViYvKA8TUs95IYCvbQEZWMSoDR40wp14XSQJNZbRsR_b6PIK4wk8rv97Ptdi5xzHMGtqqJRABlsMJUk40Waau8lv5Gs0rLUOM2iZ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-background/60 via-transparent to-transparent"></div>
+<div class="absolute top-4 right-4 bg-primary-container text-on-primary-container px-3 py-1 rounded-full text-xs font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>
+                            4.9
+                        </div>
+<div class="absolute bottom-6 left-6 text-on-primary">
+<p class="font-headline text-xl font-bold">Oia, Greece</p>
+<p class="text-sm opacity-90">Cultural Immersion</p>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="min-w-[280px] md:min-w-[340px] snap-start relative group">
+<div class="aspect-[4/5] rounded-xl overflow-hidden shadow-sm">
+<img alt="Yosemite" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Wide shot of Yosemite Valley with granite cliffs and pine forest reflected in still river water at dawn" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCITNEvaUiQ66iiCEWn3Slvd0HaHK_P5AaOQViYn7xsgdLDhoSfV8ScmVeUxmc5pn-_EpEmVbSKPjfuqYDahYpIqmbn2jnHgu_nIG4LGVmDXGa28qKMyItOwn55LrHQxPCj1Thse_eGoVYdRjQrWiao9CLLKzRwC18XD-2VNh6MG9TzQ3fkw3eP3AJIAmBBE6DGjKLhuMBlPX2GpGNY5kB0AwneErdK9yLohqFGvRV8aFTig7UFrQ4-k9s4ofQIJh8wrKEymgQE3pXb"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-background/60 via-transparent to-transparent"></div>
+<div class="absolute top-4 right-4 bg-primary-container text-on-primary-container px-3 py-1 rounded-full text-xs font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>
+                            4.8
+                        </div>
+<div class="absolute bottom-6 left-6 text-on-primary">
+<p class="font-headline text-xl font-bold">Yosemite, USA</p>
+<p class="text-sm opacity-90">Adventure &amp; Nature</p>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="min-w-[280px] md:min-w-[340px] snap-start relative group">
+<div class="aspect-[4/5] rounded-xl overflow-hidden shadow-sm">
+<img alt="Vietnam" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Lush green rice terraces carved into mountainsides of Mu Cang Chai Vietnam under soft hazy morning light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDoPfh1yDGTK8Fn_m3ekKvcxZo7mnXodo2M0JPmPGudoKR27h-tC5ASoHHVlzNFzk49sKGLDUlqJTxeHtZ7wsd_pVYT5rtHeiL8ApoJEwXA131sPFHKLc7mCLFG-wSg7kcGdwbOoZ_859uA0X3uKJYEIajAC5qfbNPbBQ0ru1_ytlL2JBt70yWuvwoGLnmcq5Fc4CrWXZp0yvD7B5F7Qv18f5iLeP6JwoQmMFgNbayp0kk4Px3_ozELQMryrVz0cCwJEOxhffbTiG-d"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-background/60 via-transparent to-transparent"></div>
+<div class="absolute top-4 right-4 bg-primary-container text-on-primary-container px-3 py-1 rounded-full text-xs font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>
+                            4.7
+                        </div>
+<div class="absolute bottom-6 left-6 text-on-primary">
+<p class="font-headline text-xl font-bold">Ha Giang, Vietnam</p>
+<p class="text-sm opacity-90">Backcountry Exploring</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Bento Grid: Upcoming Trip & Popular Categories -->
+<section class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+<!-- Upcoming Trip (6 cols) -->
+<div class="lg:col-span-7 flex flex-col gap-4">
+<h3 class="font-headline text-2xl font-bold text-on-background">Upcoming Trips</h3>
+<div class="bg-surface-container rounded-xl p-6 flex flex-col md:flex-row gap-6 items-start relative overflow-hidden group">
+<div class="w-full md:w-40 h-40 rounded-lg overflow-hidden shrink-0">
+<img alt="Amalfi Coast" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Colorful houses of Positano perched on a steep cliff overlooking the blue ocean on the Amalfi Coast" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCvrJevMBT7vjYK1AyxcWBL5DUQN78RQ3QEc1VeOOimLVon_b8sehVKIn_jnEDB6m2sFCHq17_gM5xh8sASSoz2HQzbIl1NyJH-j3LYtPblNQ2KxMwIK31Ytad0V3ohYeUhMVb434YlVzRCdI-uuKmGIOYFGTdngn5XD09mm-cnivGUmS3Q3_djHg_DKHzQJBsQrBxJaZYPocP6dyF2mUBu-Mry3JZYOoQ6xfHg7YBKBrtPyf4fS02ok1vfdSDskdU4QzTBRkPRanww"/>
+</div>
+<div class="flex-1 space-y-3">
+<div class="flex justify-between items-start">
+<div>
+<span class="bg-secondary-container text-on-secondary-container text-[10px] uppercase font-black tracking-widest px-2 py-0.5 rounded-full">In 12 Days</span>
+<h4 class="text-2xl font-bold text-on-surface mt-1">Amalfi Coast, Italy</h4>
+</div>
+<span class="material-symbols-outlined text-outline">more_horiz</span>
+</div>
+<div class="flex items-center gap-4 text-sm font-semibold text-on-surface-variant">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">calendar_today</span>
+                                Oct 14 - 21
+                            </div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">group</span>
+                                2 People
+                            </div>
+</div>
+<div class="pt-2">
+<button class="bg-primary text-on-primary px-6 py-2 rounded-full font-bold text-sm shadow-sm hover:opacity-90 transition-opacity">View Itinerary</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Popular Categories (5 cols) -->
+<div class="lg:col-span-5 flex flex-col gap-4">
+<h3 class="font-headline text-2xl font-bold text-on-background">Categories</h3>
+<div class="grid grid-cols-2 gap-4 h-full">
+<!-- Adventure -->
+<div class="bg-tertiary-container rounded-xl p-4 flex flex-col justify-between group cursor-pointer hover:bg-tertiary-dim hover:text-on-tertiary transition-all">
+<span class="material-symbols-outlined text-4xl">hiking</span>
+<p class="font-headline font-extrabold text-lg">Adventure</p>
+</div>
+<!-- Culture -->
+<div class="bg-secondary-container rounded-xl p-4 flex flex-col justify-between group cursor-pointer hover:bg-secondary hover:text-on-secondary transition-all">
+<span class="material-symbols-outlined text-4xl">museum</span>
+<p class="font-headline font-extrabold text-lg">Culture</p>
+</div>
+<!-- Food -->
+<div class="bg-surface-container-highest rounded-xl p-4 flex flex-col justify-between group cursor-pointer hover:bg-primary hover:text-on-primary transition-all">
+<span class="material-symbols-outlined text-4xl">restaurant</span>
+<p class="font-headline font-extrabold text-lg">Food</p>
+</div>
+<!-- Nature -->
+<div class="bg-surface-container-low border border-outline-variant/30 rounded-xl p-4 flex flex-col justify-between group cursor-pointer hover:bg-on-background hover:text-surface transition-all">
+<span class="material-symbols-outlined text-4xl">forest</span>
+<p class="font-headline font-extrabold text-lg">Nature</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Expedition Sheet Concept (Subtle hint at bottom) -->
+<section class="pt-8">
+<div class="bg-surface-container-low rounded-t-xl p-8 border-x border-t border-outline-variant/20">
+<div class="w-12 h-1.5 bg-outline-variant/40 rounded-full mx-auto mb-6"></div>
+<div class="flex items-center justify-between">
+<div>
+<h4 class="font-headline text-xl font-bold">Discover Local Gems</h4>
+<p class="text-on-surface-variant text-sm">Nearby attractions based on your location</p>
+</div>
+<button class="w-12 h-12 bg-white rounded-full flex items-center justify-center shadow-md text-primary">
+<span class="material-symbols-outlined">near_me</span>
+</button>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-3 bg-[#fff7d7]/80 dark:bg-yellow-950/90 backdrop-blur-xl rounded-t-[3rem] pb-safe shadow-[0_-8px_30px_rgba(54,47,0,0.06)]">
+<!-- Home (Active) -->
+<a class="flex flex-col items-center justify-center bg-[#fecb00] text-[#705900] rounded-full px-6 py-2 transition-all duration-300 Active: scale-110 active:opacity-80 transition-transform" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home_max</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[11px] font-semibold uppercase tracking-widest mt-1">Home</span>
+</a>
+<!-- Explore -->
+<a class="flex flex-col items-center justify-center text-[#655c25] px-4 py-2 hover:text-[#705900] dark:hover:text-yellow-400 transition-all" href="#">
+<span class="material-symbols-outlined">explore</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[11px] font-semibold uppercase tracking-widest mt-1">Explore</span>
+</a>
+<!-- Itinerary -->
+<a class="flex flex-col items-center justify-center text-[#655c25] px-4 py-2 hover:text-[#705900] dark:hover:text-yellow-400 transition-all" href="#">
+<span class="material-symbols-outlined">event_note</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[11px] font-semibold uppercase tracking-widest mt-1">Itinerary</span>
+</a>
+<!-- Profile -->
+<a class="flex flex-col items-center justify-center text-[#655c25] px-4 py-2 hover:text-[#705900] dark:hover:text-yellow-400 transition-all" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[11px] font-semibold uppercase tracking-widest mt-1">Profile</span>
+</a>
+</nav>
+<!-- Floating Action Button (Only on main dashboard) -->
+<button class="fixed right-6 bottom-24 w-16 h-16 bg-primary text-on-primary rounded-full flex items-center justify-center shadow-xl z-30 active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-3xl">add</span>
+</button>
+</body></html>
